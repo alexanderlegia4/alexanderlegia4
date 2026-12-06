@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Alex 👋
 
-<!--
-**alexanderlegia4/alexanderlegia4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a recent Year 12 graduate and an aspiring engineer interested in software development with experience in Audio/Visual technology.
 
-Here are some ideas to get you started:
+Am familiar with:
+- Python 
+    - Data Analysis (including Pandas, numpy, matplotlib)
+    - Machine Learning (including scikit-learn, OpenCV)
+- Web development
+    - Vanilla HTML, CSS, JS
+    - Just getting started with React + Vite and TailwindCSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### Digital AV Crew Run Sheet
+A web application designed to help school AV crews manage live events and replace paper-based run sheets.
+
+### Gesture-Controlled Mouse
+A computer-vision project that uses hand gestures to control the mouse cursor in real time.
