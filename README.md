@@ -2,13 +2,17 @@
 
 I'm a recent Year 12 graduate and an aspiring engineer interested in software development with experience in Audio/Visual technology.
 
-Am familiar with:
+I am familiar with:
 - Python 
     - Data Analysis (including Pandas, numpy, matplotlib)
     - Machine Learning (including scikit-learn, OpenCV)
 - Web development
     - Vanilla HTML, CSS, JS
     - Just getting started with React + Vite and TailwindCSS
+- Mechatronics
+    - Arduino
+    - Micro:Bit
+    - Lego Mindstorms
 
 ## Projects
 
